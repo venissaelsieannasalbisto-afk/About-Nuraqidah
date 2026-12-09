@@ -44,32 +44,6 @@
 <footer>
 <p><strong>♡ Enjoy Every Moment ♡</strong></p>
 </div>
-
-<script>
-const clock = document.getElementById("malaysia-clock");
-
-const malaysiaDateTime = new Intl.DateTimeFormat("en-MY", {
-    timeZone: "Asia/Kuala_Lumpur",
-    day: "numeric",
-    month: "short",
-    year: "numeric",
-    hour: "numeric",
-    minute: "2-digit",
-    second: "2-digit",
-    hour12: true
-});
-
-function updateClock() {
-    const now = new Date();
-    clock.textContent = malaysiaDateTime.format(now);
-    clock.dateTime = now.toISOString();
-}
-
-updateClock();
-setInterval(updateClock, 1000);
-</script>
-</body>
-</html>
   
 <p>This website is developed to fulfill individual assignment for IMD318</p>
 <p>Created by Venissa Elsie Anna Salbisto. © 2026</p>
